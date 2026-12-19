@@ -415,7 +415,7 @@ footer b{color:var(--red);}
       <div class="info-row"><span class="info-key">1.</span><span class="info-val">Miner per USB-Datenkabel an den Computer</span></div>
       <div class="info-row"><span class="info-key">2.</span><span class="info-val">Gerät oben wählen, „installieren“ tippen</span></div>
       <div class="info-row"><span class="info-key">3.</span><span class="info-val">Anschluss (COM-Port) auswählen</span></div>
-      <div class="info-row"><span class="info-key">4.</span><span class="info-val">WLAN am Miner eintragen – NerdMiner: gleich mit BTC-Adresse. Bitaxe, NerdAxe, Nano: BTC-Adresse danach im Dashboard unter Einstellungen</span></div>
+      <div class="info-row"><span class="info-key">4.</span><span class="info-val">WLAN am Miner eintragen – NerdMiner: gleich mit BTC-Adresse. NerdAxe: BTC-Adresse schon bei der Einrichtung. Bitaxe, Nano: danach im Dashboard unter Einstellungen</span></div>
     </div>
     <div class="info-card">
       <h4>Hilfe</h4>
@@ -536,7 +536,7 @@ async function start(btn) {
   busy = false;
   const next = mode === "up"
     ? "Dein Miner startet neu und läuft mit deinen bisherigen Einstellungen weiter."
-    : (kind === "nx" ? "Dein Miner startet neu. Verbinde dich mit dem WLAN <b>NerdAxe_…</b>, tippe auf die <b>Lupe</b>, wähle dein WLAN, gib das Passwort ein, speichere und starte neu (Restart). Danach öffnest du das Dashboard über die IP-Adresse des Miners und trägst unter <b>Einstellungen</b> deine BTC-Adresse ein."
+    : (kind === "nx" ? "Dein Miner startet neu. Verbinde dich mit dem WLAN <b>NerdAxe_…</b>, tippe auf die <b>Lupe</b>, wähle dein WLAN, gib das Passwort und deine BTC-Adresse ein, speichere und starte neu (Restart). Die BTC-Adresse trägst du schon hier ein, nicht erst im Dashboard."
                      : kind === "bx" ? "Dein Miner startet neu. Verbinde dich mit dem WLAN <b>Bitaxe_…</b>, tippe auf die <b>Lupe</b>, wähle dein WLAN, gib das Passwort ein, speichere und starte neu (Restart). Danach öffnest du das Dashboard über die IP-Adresse des Miners und trägst unter <b>Einstellungen</b> deine BTC-Adresse ein."
                      : kind === "bn" ? "Dein Nano startet neu. Verbinde dich mit seinem WLAN-Zugang (Hotspot), tippe auf die <b>Lupe</b>, wähle dein WLAN, gib das Passwort ein und speichere. Dann auf <b>Save &amp; restart</b> tippen. Danach öffnest du das Dashboard über die IP-Adresse des Nanos und trägst unter <b>Einstellungen</b> deine BTC-Adresse ein." : kind === "bf" ? "Dein Display startet neu. Verbinde dich mit dem WLAN <b>BitForge-Display</b> und trage dein WLAN ein."
                      : kind === "hz" ? "Dein Display startet neu. Verbinde dich mit dem WLAN <b>NerdHeizungAP</b> (Passwort <b>nerdheizung</b>) und trage dein WLAN, Pool und Benutzer ein. Falsches WLAN? BOOT 5 Sekunden halten."
